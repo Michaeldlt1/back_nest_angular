@@ -21,7 +21,7 @@ git remote -v
 
 git add .
 git commit -m "proyecto base"
-git push origin main
+git push origin master
 
 ```
 
@@ -29,7 +29,7 @@ git push origin main
 
 - para forzar
 
-git push -f origin main
+git push -f origin master
 
 ```
 
