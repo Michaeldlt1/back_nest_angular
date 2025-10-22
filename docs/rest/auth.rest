@@ -17,3 +17,8 @@ Content-Type: application/json
     "email":"cor@reo.com",
     "password":"123456"  
 }
+
+### users
+
+GET http://127.0.0.1:3000/users
+Authorization: Bearer <eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImFkbWluQGdtYWlsLmNvbSIsImlkIjoxLCJpYXQiOjE3NjA3MjI2NDEsImV4cCI6MTc2MDcyMjcwMX0.CaVXr_nEyhrZXyLnd7YNJ9cW0TAiAZ1fs61cQUr3hHQ>
